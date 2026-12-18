@@ -23,9 +23,9 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     lg: 54,
   };
   const dim = iconSizes[size];
-  const strokeColor = tone === "dark" ? "#F6F3EC" : "#1B4332";
-  const textColor = tone === "dark" ? "#F6F3EC" : "#1F211E";
-  const subColor = tone === "dark" ? "rgba(246, 243, 236, 0.72)" : "#4A4E47";
+  const strokeColor = tone === "dark" ? "#facc15" : "#16a34a";
+  const textColor = tone === "dark" ? "#ffffff" : "#052e16";
+  const subColor = tone === "dark" ? "#fde047" : "#15803d";
   const rotationClass = speed === "feature" ? "wr-rotate-feature" : "wr-rotate-nav";
 
   return (

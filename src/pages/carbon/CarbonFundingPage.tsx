@@ -193,7 +193,7 @@ export const CarbonFundingPage: React.FC = () => {
               </ul>
             </div>
 
-            <div className="lg:col-span-5 bg-forest border border-paper/15 rounded-[4px] p-8 space-y-5">
+            <div className="lg:col-span-5 bg-brand-green-900 border border-brand-yellow-400/30 rounded-[4px] p-8 space-y-5">
               <div className="min-h-[120px] flex flex-col justify-between pb-5 border-b border-paper/15">
                 <span className="text-xs uppercase tracking-widest text-paper/65">
                   Indicative pilot budget

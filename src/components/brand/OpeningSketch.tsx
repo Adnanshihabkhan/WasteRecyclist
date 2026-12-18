@@ -147,7 +147,7 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
             <path
               className="wr-sketch-arrow-1"
               d="M 0 -64 A 64 64 0 0 1 63.0 -11.2 M 50.0 -19.5 L 63.6 -9.8 L 69.8 -25.2"
-              stroke="#2C302B"
+              stroke="#16a34a"
               strokeWidth="4.2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -157,7 +157,7 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
             <path
               className="wr-sketch-arrow-2"
               d="M 55.4 32.0 A 64 64 0 0 1 -21.8 60.2 M -8.5 55.2 L -23.6 59.5 L -16.1 73.2"
-              stroke="#1B4332"
+              stroke="#eab308"
               strokeWidth="4.2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -167,7 +167,7 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
             <path
               className="wr-sketch-arrow-3"
               d="M -55.4 32.0 A 64 64 0 0 1 -23.8 -59.4 M -36.8 -58.2 L -22.0 -60.0 L -25.4 -44.6"
-              stroke="#2C302B"
+              stroke="#15803d"
               strokeWidth="4.2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -179,7 +179,7 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
               y="10"
               textAnchor="middle"
               className="wr-sketch-wr font-serif"
-              fill="#1F211E"
+              fill="#052e16"
               fontSize="30"
               fontWeight="600"
               letterSpacing="1"
@@ -194,7 +194,7 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
             y="228"
             textAnchor="middle"
             className="wr-sketch-wordmark font-serif"
-            fill="#1F211E"
+            fill="#052e16"
             fontSize="30"
             fontWeight="500"
             fontStyle="italic"
@@ -203,14 +203,14 @@ export const OpeningSketch: React.FC<OpeningSketchProps> = ({
             Waste Recyclist
           </text>
 
-          {/* Delicate graphite underline rule */}
+          {/* Delicate yellow underline rule */}
           <line
             x1="70"
             y1="244"
             x2="250"
             y2="244"
-            stroke="#B85437"
-            strokeWidth="1.2"
+            stroke="#eab308"
+            strokeWidth="1.6"
             strokeLinecap="round"
             className="wr-sketch-rule"
           />

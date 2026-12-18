@@ -8,16 +8,16 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-forest text-paper hover:bg-forest-dark",
-        terracotta: "bg-terracotta text-paper-light hover:bg-terracotta-dark",
+        default: "bg-brand-green-700 text-white hover:bg-brand-green-800",
+        terracotta: "bg-brand-yellow-400 text-brand-green-950 font-semibold hover:bg-brand-yellow-300",
         outline:
-          "border border-forest text-forest bg-transparent hover:bg-forest hover:text-paper",
+          "border border-brand-green-700 text-brand-green-800 bg-transparent hover:bg-brand-green-700 hover:text-white",
         outlineLight:
-          "border border-paper/75 text-paper bg-transparent hover:bg-paper hover:text-charcoal",
+          "border border-brand-yellow-300/80 text-brand-yellow-300 bg-transparent hover:bg-brand-yellow-400 hover:text-brand-green-950",
         outlineCharcoal:
-          "border border-rule text-charcoal bg-paper-light hover:border-forest hover:text-forest",
-        ghost: "text-charcoal hover:text-forest hover:bg-paper-dark/60",
-        link: "text-forest underline underline-offset-4 hover:text-forest-dark p-0 h-auto",
+          "border border-rule text-charcoal bg-paper-light hover:border-brand-green-600 hover:text-brand-green-800",
+        ghost: "text-charcoal hover:text-brand-green-800 hover:bg-paper-dark/60",
+        link: "text-brand-green-700 underline underline-offset-4 hover:text-brand-green-900 p-0 h-auto",
       },
       size: {
         default: "h-11 px-5 py-2.5",

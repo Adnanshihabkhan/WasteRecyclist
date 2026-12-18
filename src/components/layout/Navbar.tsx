@@ -158,7 +158,7 @@ export const Navbar: React.FC = () => {
             );
           })}
 
-          <Button asChild size="sm" variant="default" className="ml-2">
+          <Button asChild size="sm" variant="terracotta" className="ml-2">
             <Link to="/contact">Partner with us</Link>
           </Button>
         </nav>

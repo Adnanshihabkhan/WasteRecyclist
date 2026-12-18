@@ -142,7 +142,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
       )}
 
       {error && (
-        <div className="mb-6 p-3.5 bg-terracotta-tint border border-terracotta/40 rounded-[3px] text-sm text-terracotta-dark">
+        <div className="mb-6 p-3.5 bg-red-50 border border-red-200 rounded-[3px] text-sm text-red-800">
           {error}
         </div>
       )}

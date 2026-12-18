@@ -43,15 +43,15 @@ export const HomePage: React.FC = () => {
   return (
     <div className="bg-paper text-charcoal">
       {/* 1.1 HERO — Full-bleed documentary photograph + 15s rotating WR logo mark */}
-      <section className="relative min-h-[82vh] flex items-end bg-charcoal text-paper overflow-hidden">
+      <section className="relative min-h-[82vh] flex items-end bg-brand-green-950 text-white overflow-hidden">
         <img
           src="/images/hero_banner.jpg"
           alt="Waste workers operating a sorting line at a material recovery facility"
-          className="absolute inset-0 w-full h-full object-cover object-center opacity-45"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-35"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/70 to-charcoal/35"
+          className="absolute inset-0 bg-gradient-to-t from-brand-green-950 via-brand-green-950/75 to-brand-green-900/40"
         />
 
         <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 pt-24 pb-16 sm:pb-24">
@@ -163,8 +163,8 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* 1.4 METRICS BAND — One number per tile, min 120px height, terracotta highlight */}
-      <section className="border-b border-rule bg-forest-dark text-paper">
+      {/* 1.4 METRICS BAND — One number per tile, min 120px height, yellow highlight */}
+      <section className="border-b border-rule bg-brand-green-950 text-white">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-24">
           <div className="max-w-2xl mb-12 space-y-2">
             <h2 className="font-serif text-3xl sm:text-4xl text-paper">
@@ -176,7 +176,7 @@ export const HomePage: React.FC = () => {
             {HOME_METRICS.map((metric) => (
               <div
                 key={metric.label}
-                className="bg-forest-dark p-7 min-h-[140px] flex flex-col justify-between gap-3"
+                className="bg-brand-green-950 p-7 min-h-[140px] flex flex-col justify-between gap-3"
               >
                 <div className="font-serif text-3xl sm:text-[2.2rem] leading-none text-terracotta-tint">
                   <CountUpValue
